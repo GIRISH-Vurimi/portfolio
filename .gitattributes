@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.{js,jsx,ts,tsx,css,scss,html,json,md,yml,yaml} text eol=lf
+*.{jpg,jpeg,png,gif,ico,webp,woff,woff2,ttf,otf,eot,pdf} binary
